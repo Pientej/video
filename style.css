@@ -1,0 +1,70 @@
+/* Genel sayfa stili */
+body {
+  background-color: #1b3a4b;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Başlık stili */
+h1 {
+  color: #f0f0f0;
+  border-bottom: 2px solid #065a60;
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+/* Paragraf açıklama */
+p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 1.1em;
+  color: #e0e0e0;
+}
+
+/* Buton ortak stilleri */
+button {
+  background-color: #4d194d;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+/* Buton hover efekti */
+button:hover {
+  background-color: #3e1f47;
+}
+
+/* Footer yazısı (small) */
+small {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #999;
+  font-size: 0.85em;
+}
+
+/* Responsive uyum */
+@media (max-width: 600px) {
+  button {
+    width: 80%;
+    font-size: 1em;
+  }
+
+  p {
+    padding: 0 20px;
+  }
+}

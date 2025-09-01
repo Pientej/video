@@ -1,0 +1,101 @@
+body {
+  background-color: #1b3a4b;
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+h1 {
+  color: #f0f0f0;
+  border-bottom: 2px solid #065a60;
+  padding-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  color: #e0e0e0;
+}
+
+input[type="text"],
+input[type="file"] {
+  background-color: #212f45;
+  border: 1px solid #065a60;
+  color: #ffffff;
+  padding: 8px;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 5px;
+}
+
+input[type="submit"] {
+  background-color: #065a60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #006466;
+}
+
+button {
+  background-color: #4d194d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3e1f47;
+}
+
+.small {
+  position: absolute;
+  bottom: 0;
+  margin-left: 35%;
+  color: #999;
+  font-size: 14px;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 20px;
+  display: inline-block;
+  margin-right: 20px;
+  vertical-align: top;
+}
+
+.video-container img {
+  width: 100%;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.video-container video {
+  display: none;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-container img:hover {
+  opacity: 0.7;
+}
+
+.video-container.active video {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #999;
+}
+
+
